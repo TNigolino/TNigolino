@@ -1,10 +1,12 @@
 ## 👦 Hello, I'm Thiago Nigolino
 
-I'm **16** years old.
+- I'm **16** years old.
 
-I will be a **FullStack Developer** 👨‍🎓 !
+- I will be a **FullStack Developer** 👨‍🎓 !, I am currently an **Information Technology** student at Senac RS.
 
-I have a strong interest in **programming**, **technological innovation** and **games**.
+- I have a strong interest in **programming**, **technological innovation**
+
+- And I **learn something new every day**.
 
 
 ## 🏅 Certifications
@@ -35,12 +37,15 @@ I have a strong interest in **programming**, **technological innovation** and **
 
 - **Systems Development Technician** (in progress) 👔
 
-## My Statistics
 
+## 📊 My Principal Languages
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=TNigolino&layout=donut&hide_title=true&langs_count=5&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=TNigolino&layout=donut&hide_title=true&langs_count=5&theme=dark_github)
 
 
 ## 💬 Let's Talk!
+
+- Feel free to reach out if you want to chat about **IT** and **Projects**! 😁.
 
 📲 My **Email**: thiagonigolino@gmail.com
 
@@ -49,3 +54,5 @@ I have a strong interest in **programming**, **technological innovation** and **
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DalvanaRibeiro/DalvanaRibeiro/output/github-contribution-grid-snake-dark.svg">
   <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/DalvanaRibeiro/DalvanaRibeiro/output/github-contribution-grid-snake.svg">
 </picture>
+
+## 🤜🤛 Believe in Yourself
