@@ -12,8 +12,11 @@
 ## 🏅 Certifications
 
 <p>
-  <a href="https://www.credly.com/badges/c47ee35a-ddc2-48e3-8a70-58008c39dd22/public_url">
+  <a href="https://www.credly.com/badges/fd7b48c8-b39e-403c-9c75-2d57a68d61c2/public_url">
     <img src="https://images.credly.com/size/220x220/images/b93bf373-3da6-4ada-9879-a0c39d6a11f8/image.png" width="100" style="margin-right: 10px;"/>
+  </a>
+  <a href="https://www.credly.com/badges/c47ee35a-ddc2-48e3-8a70-58008c39dd22/public_url">
+    <img src="https://images.credly.com/size/110x110/images/e2d12302-10f9-40d4-8ff1-066a7008b61d/blob" width="100" style="margin-right: 10px;"/>
   </a>
 </p>
 
