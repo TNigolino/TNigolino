@@ -38,7 +38,7 @@
 
 ## 🎓 My Academic Background
 
-- **Systems Development Technician** (in progress) 👔
+- **Systems Development Technician** (in progress) **Senac - RS** 👔
 
 
 ## 📊 My Principal Languages
